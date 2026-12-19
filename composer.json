@@ -2,7 +2,7 @@
     "name": "nocall/nocall",
     "description": "PHP client for the NoCall API: phone number lookup, spam call and SMS scam checks.",
     "type": "library",
-    "license": "proprietary",
+    "license": "MIT",
     "homepage": "https://nocall.io",
     "keywords": ["phone", "phone-lookup", "spam", "sms", "scam", "caller-id"],
     "support": { "email": "support@nocall.io", "source": "https://github.com/NoCall-App/nocall-php" },
