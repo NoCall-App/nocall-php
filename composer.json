@@ -1,0 +1,12 @@
+{
+    "name": "nocall/nocall",
+    "description": "PHP client for the NoCall API: phone number lookup, spam call and SMS scam checks.",
+    "type": "library",
+    "license": "proprietary",
+    "homepage": "https://nocall.io",
+    "keywords": ["phone", "phone-lookup", "spam", "sms", "scam", "caller-id"],
+    "support": { "email": "support@nocall.io", "source": "https://github.com/NoCall-App/nocall-php" },
+    "require": { "php": ">=8.1", "ext-curl": "*", "ext-json": "*" },
+    "autoload": { "psr-4": { "NoCall\\": "src/" } },
+    "scripts": { "test": "php tests/client_test.php" }
+}
